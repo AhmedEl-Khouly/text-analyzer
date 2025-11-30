@@ -1,0 +1,9 @@
+   Hello, world! This is a sample text file for testing the Word Counter project.
+It contains multiple lines,    multiple spaces, and punctuation... 
+Python is great. python is simple; PYTHON is powerful!
+Do you like Python? Yes, I like python.
+
+There are numbers: 123 456.
+Empty lines follow:
+
+   End of file.
